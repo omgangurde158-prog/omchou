@@ -17,6 +17,13 @@ return {
         max_devices = 5,
         SLOT = "2"
     },
+    ["testingkey"] = {
+        type = "omchou",
+        expiry = "2027-03-01",
+        valid = false, // block key
+        max_devices = 5,
+        SLOT = "6"
+    },
     ["SINGLE_USER"] = {
         type = "VIP",
         expiry = "2025-01-01",
